@@ -1,0 +1,332 @@
+[
+    {
+        "number": 1,
+        "question": "De acordo com o Regulamento Interno, qual é a escola sede do Agrupamento de Escolas Álvaro Velho?",
+        "options": [
+            {"text": "Escola Básica do 1.º Ciclo / Jardim de Infância dos Fidalguinhos", "isCorrect": false, "rationale": "Esta é uma das unidades que compõe a rede do agrupamento, mas a sede está na Álvaro Velho."},
+            {"text": "Escola Básica do 1.º Ciclo / Jardim de Infância n.º 1", "isCorrect": false, "rationale": "Esta escola faz parte do agrupamento, mas não detém o estatuto de sede administrativa."},
+            {"text": "Escola Básica do 1.º Ciclo / Jardim de Infância n.º 2", "isCorrect": false, "rationale": "A sede localiza-se na escola que serve os 2.º e 3.º ciclos."},
+            {"text": "Escola Básica dos 2.º e 3.º Ciclos Álvaro Velho", "isCorrect": true, "rationale": "Este estabelecimento de ensino é identificado no Artigo 2.º como a sede da unidade organizacional."}
+        ],
+        "hint": "Procura a escola que abrange os níveis de ensino mais elevados do agrupamento."
+    },
+    {
+        "number": 2,
+        "question": "Qual é o órgão responsável pela direção estratégica e definição das linhas orientadoras do Agrupamento?",
+        "options": [
+            {"text": "Diretor", "isCorrect": false, "rationale": "O Diretor assegura a gestão executiva, mas as linhas orientadoras são definidas pelo Conselho Geral."},
+            {"text": "Conselho Administrativo", "isCorrect": false, "rationale": "A competência deste conselho é estritamente deliberativa em matérias financeiras."},
+            {"text": "Conselho Geral", "isCorrect": true, "rationale": "O Artigo 7.º define este órgão como o responsável pela direção estratégica do agrupamento."},
+            {"text": "Conselho Pedagógico", "isCorrect": false, "rationale": "Este órgão foca-se na coordenação e supervisão pedagógica."}
+        ],
+        "hint": "É o órgão que assegura a representação de toda a comunidade educativa."
+    },
+    {
+        "number": 3,
+        "question": "Em que situação é expressamente proibido o uso de smartphones no Agrupamento de Escolas Álvaro Velho?",
+        "options": [
+            {"text": "Apenas quando o aluno não tem autorização dos pais", "isCorrect": false, "rationale": "A proibição no 1.º ciclo é uma norma institutional universal."},
+            {"text": "Em todo o espaço escolar do 1.º Ciclo", "isCorrect": true, "rationale": "O Artigo 100.º determina que no 1.º ciclo é proibido o uso destes dispositivos no espaço escolar."},
+            {"text": "Sempre que o aluno esteja na Biblioteca", "isCorrect": false, "rationale": "O foco regulamentar de interdição total foca-se no ensino primário."},
+            {"text": "Apenas durante os intervalos no 2.º Ciclo", "isCorrect": false, "rationale": "Nos ciclos seguintes o uso é mitigado por regras específicas de ruído."}
+        ],
+        "hint": "Verifica as regras específicas para os alunos mais novos do agrupamento."
+    },
+    {
+        "number": 4,
+        "question": "No 2.º e 3.º Ciclos, o que acontece à terceira situação de falta de pontualidade injustificada?",
+        "options": [
+            {"text": "O aluno é suspenso imediatamente por 3 dias", "isCorrect": false, "rationale": "A micro-infração de atraso acumulada gera penalizações administrativas de assiduidade."},
+            {"text": "É registada uma falta injustificada (FI)", "isCorrect": true, "rationale": "De acordo com o Artigo 108.º, à terceira ocorrência de atraso, deve marcar-se falta injustificada."},
+            {"text": "O Encarregado de Educação é convocado para uma reunião com o Diretor", "isCorrect": false, "rationale": "A convocação direta ocorre em patamares de absentismo mais severos."},
+            {"text": "O aluno perde o direito de frequentar a aula nesse dia", "isCorrect": false, "rationale": "O aluno deve assistir à aula mesmo chegando com atraso."}
+        ],
+        "hint": "Considera como o sistema converte comportamentos de atraso repetido em faltas globais."
+    },
+    {
+        "number": 5,
+        "question": "Qual é a principal finalidade da Oficina de Apoio ao Aluno (OAA)?",
+        "options": [
+            {"text": "Servir de depósito para material escolar perdido", "isCorrect": false, "rationale": "Os achados são encaminhados para a Coordenação ou portaria."},
+            {"text": "Substituir o refeitório em dias de chuva", "isCorrect": false, "rationale": "A OAA desempenha funções técnico-pedagógicas específicas."},
+            {"text": "Funcionar como local exclusivo para explicações de Matemática", "isCorrect": false, "rationale": "O apoio visa o comportamento, inclusão e retenção escolar geral."},
+            {"text": "Prevenir e combater a indisciplina e o absentismo", "isCorrect": true, "rationale": "O Artigo 87.º define a OAA como uma medida preventiva e de combate à indisciplina estrutural."}
+        ],
+        "hint": "Pensa numa estrutura que acolhe alunos que recebem ordem de saída temporária da sala de aula."
+    },
+    {
+        "number": 6,
+        "question": "Quantas faltas injustificadas levam à perda do direito de frequentar a Sala de Estudo ou os Apoios Individualizados?",
+        "options": [
+            {"text": "Dez faltas injustificadas", "isCorrect": false, "rationale": "O limite é mais curto para otimizar os recursos do agrupamento."},
+            {"text": "Cinco faltas injustificadas", "isCorrect": false, "rationale": "Cinco aplica-se a patamares de alerta, mas a exclusão de apoios é anterior."},
+            {"text": "Três faltas injustificadas", "isCorrect": true, "rationale": "O Artigo 75.º e o Artigo 76.º determinam a exclusão de apoios e salas de estudo após a 3.ª falta injustificada."},
+            {"text": "Uma falta injustificada", "isCorrect": false, "rationale": "O regulamento tolera um deslize isolado antes de aplicar a cessação do apoio."}
+        ],
+        "hint": "Este número é recurrent no regulamento para cancelamento de regalias por falta de assiduidade."
+    },
+    {
+        "number": 7,
+        "question": "Qual destes critérios impede um aluno de integrar o Quadro de Mérito Académico?",
+        "options": [
+            {"text": "Ter sido alvo de medidas disciplinares no ano letivo", "isCorrect": true, "rationale": "O Artigo 104.º proíbe a integração nos Quadros de Mérito a alunos com sanções disciplinares."},
+            {"text": "Ter faltado justificadamente a uma prova de avaliação", "isCorrect": false, "rationale": "Faltas devidamente justificadas e repostas não invalidam o mérito do aluno."},
+            {"text": "Viver fora da zona de influência da escola", "isCorrect": false, "rationale": "A morada civil não interfere na avaliação do rendimento escolar."},
+            {"text": "Não participar em atividades de desporto escolar", "isCorrect": false, "rationale": "O desporto escolar é de adesão voluntária e livre."}
+        ],
+        "hint": "O mérito exige não só aproveitamento cognitivo, mas um comportamento exemplar."
+    },
+    {
+        "number": 8,
+        "question": "Qual é a prazo máximo para o Encarregado de Educação justificar uma falta do aluno?",
+        "options": [
+            {"text": "Vinte e quatro horas", "isCorrect": false, "rationale": "Seria um prazo manifestamente impraticável para o ambiente familiar."},
+            {"text": "Até ao final do período letivo", "isCorrect": false, "rationale": "As faltas devem ter tratamento célere sob pena de perda de efeito do plano pedagógico."},
+            {"text": "Três dias úteis", "isCorrect": true, "rationale": "Nos termos do Estatuto do Aluno integrado no regulamento, as faltas devem ser justificadas em 3 dias úteis."},
+            {"text": "Cinco dias úteis", "isCorrect": false, "rationale": "Cinco dias úteis excede o estipulado na lei escolar portuguesa aplicável."}
+        ],
+        "hint": "É um período medido em dias de trabalho, superior a 48 horas."
+    },
+    {
+        "number": 9,
+        "question": "O que dita o regulamento sobre o consumo e repetição de refeições no refeitório?",
+        "options": [
+            {"text": "Os alunos podem solicitar a quantidade adequada e repetir se o desejarem", "isCorrect": true, "rationale": "O Artigo 210.º salvaguarda expressamente o direito de repetição da refeição para satisfação nutricional."},
+            {"text": "É estritamente proibido repetir qualquer prato por razões de orçamento", "isCorrect": false, "rationale": "O regulamento não restringe a repetição alimentar se houver excedente confecionado."},
+            {"text": "Só os alunos do 3.º ciclo podem repetir o prato principal", "isCorrect": false, "rationale": "O direito estende-se com equidade a todos os ciclos utentes do refeitório."},
+            {"text": "A repetição obriga ao pagamento de uma segunda senha cheia", "isCorrect": false, "rationale": "A repetição do menu disponível não acarreta custos extra na bilheteira."}
+        ],
+        "hint": "Consulta as normas de civilidade e atendimento aos utentes na cantina."
+    },
+    {
+        "number": 10,
+        "question": "Quantas fichas de avaliação de aprendizagens podem ser realizadas, no máximo, num único dia?",
+        "options": [
+            {"text": "Três fichas", "isCorrect": false, "rationale": "A sobrecarga inviabilizaria a equidade e o rendimento psicológico do discente."},
+            {"text": "Duas fichas", "isCorrect": false, "rationale": "O limite diário protege o estudante de acumulações sumativas."},
+            {"text": "Uma ficha", "isCorrect": true, "rationale": "O Artigo 125.º estipula explicitamente o limite máximo de uma ficha de avaliação por dia."},
+            {"text": "Não existe limite determinado", "isCorrect": false, "rationale": "O calendário de avaliações é regulado para evitar abusos letivos."}
+        ],
+        "hint": "O regulamento proíbe a sobreposição de duas fichas na mesma data civil."
+    },
+    {
+        "number": 11,
+        "question": "O que deve o aluno do 2.º ou 3.º Ciclo apresentar para entrar e sair da escola através do controlo magnético?",
+        "options": [
+            {"text": "Caderneta Escolar em suporte físico", "isCorrect": false, "rationale": "A caderneta serve para correspondência interna e encarregados de educação."},
+            {"text": "Autorização manuscrita do Diretor de Turma", "isCorrect": false, "rationale": "Usa-se apenas em saídas excecionais fora do horário regular."},
+            {"text": "Cartão de Estudante", "isCorrect": true, "rationale": "O Artigo 187.º consagra o uso do cartão magnético como obrigatório para controlo de portaria."},
+            {"text": "Cartão de Cidadão nacional", "isCorrect": false, "rationale": "O sistema informático interno funciona apenas com o cartão escolar emitido."}
+        ],
+        "hint": "É o cartão pessoal que também centraliza os saldos monetários para o bar."
+    },
+    {
+        "number": 12,
+        "question": "Quem detém a competência para designar o Coordenador de cada estabelecimento do 1.º ciclo ou pré-escolar?",
+        "options": [
+            {"text": "O Conselho de Docentes por voto secreto", "isCorrect": false, "rationale": "Não se trata de um procedimento eleitoral direto entre pares."},
+            {"text": "A Câmara Municipal do Barreiro", "isCorrect": false, "rationale": "A autarquia trata do edificado, não das chefias pedagógicas intermédias."},
+            {"text": "O Conselho Geral por maioria", "isCorrect": false, "rationale": "O Conselho Geral escolhe o Diretor, mas delega as nomeações subsequentes."},
+            {"text": "O Diretor do Agrupamento", "isCorrect": true, "rationale": "O Artigo 26.º confere ao Diretor o poder exclusivo de nomeação dos coordenadores de escola."}
+        ],
+        "hint": "Cabe ao topo da gestão executiva escolher as suas chefias de confiança nas escolas anexas."
+    },
+    {
+        "number": 13,
+        "question": "Qual é a duração do mandato do Coordenador de Diretores de Turma?",
+        "options": [
+            {"text": "Dois anos civis", "isCorrect": false, "rationale": "A temporalidade está indexada ao ano de organização escolar letiva."},
+            {"text": "Um ano letivo", "isCorrect": true, "rationale": "O Artigo 21.º fixa o mandato deste órgão de coordenação em apenas um ano letivo, renovável."},
+            {"text": "Quatro anos letivos", "isCorrect": false, "rationale": "A vigência quadrienal aplica-se aos diretores e chefes de departamento curricular."},
+            {"text": "Vitalício até cessação de funções na escola", "isCorrect": false, "rationale": "As chefias intermédias são cargos amovíveis de exercício temporário."}
+        ],
+        "hint": "Este cargo pedagógico é avaliado e nomeado no arranque de cada ano escolar."
+    },
+    {
+        "number": 14,
+        "question": "No programa informático, qual é a sigla utilizada para o registo de uma falta de material?",
+        "options": [
+            {"text": "MD (Material Didático)", "isCorrect": false, "rationale": "A nomenclatura informática não adotou esta abreviatura."},
+            {"text": "FP (Falta de Pontualidade)", "isCorrect": false, "rationale": "FP serve exclusivamente para os atrasos cronometrados."},
+            {"text": "FM (Falta de Material)", "isCorrect": true, "rationale": "O Artigo 109.º dita o uso estrito da sigla 'FM' para as ocorrências de falta de recursos didáticos."},
+            {"text": "FI (Falta Injustificada)", "isCorrect": false, "rationale": "A FI é a tipologia de ausência global, não o marcador de material."}
+        ],
+        "hint": "Usa as letras iniciais diretas da expressão em língua portuguesa."
+    },
+    {
+        "number": 15,
+        "question": "Qual é o limite máximo regulamentar de crianças integradas num grupo de educação pré-escolar?",
+        "options": [
+            {"text": "25 crianças", "isCorrect": true, "rationale": "O Artigo 160.º estipula o rácio máximo de 25 crianças por sala para salvaguarda pedagógica."},
+            {"text": "30 crianças", "isCorrect": false, "rationale": "Trinta violaria os normativos nacionais e de segurança física infantil."},
+            {"text": "28 crianças", "isCorrect": false, "rationale": "Este valor ultrapassa a barreira fixada para o ensino pré-primário."},
+            {"text": "20 crianças", "isCorrect": false, "rationale": "Vinte é o teto para grupos com necessidades complexas severas plurideficientes."}
+        ],
+        "hint": "Trata-se de um número correspondente a um quarto de uma centena completa."
+    },
+    {
+        "number": 16,
+        "question": "O que dita o regulamento que o aluno faça ao encontrar um bem ou objeto perdido na escola?",
+        "options": [
+            {"text": "Entregá-lo na Coordenação do Estabelecimento ou nos Serviços de Gestão", "isCorrect": true, "rationale": "O Artigo 184.º manda centralizar os achados nos serviços administrativos para identificação do dono."},
+            {"text": "Manter a custódia do objeto até ver um anúncio informal na turma", "isCorrect": false, "rationale": "A retenção privada de bens alheios contraria os deveres de cidadania do regulamento."},
+            {"text": "Depositar o bem no exterior do perímetro escolar por segurança", "isCorrect": false, "rationale": "Compete à instituição zelar pelo depósito seguro dos objetos reclamados."},
+            {"text": "Ignorar o objeto e deixá-lo exposto no chão do bloco", "isCorrect": false, "rationale": "O aluno deve colaborar ativamente na manutenção da ordem e apoio mútuo."}
+        ],
+        "hint": "A burocracia escolar gerencia um balcão centralizado para arquivo de perdidos e achados."
+    },
+    {
+        "number": 17,
+        "question": "Qual é a política do Agrupamento Álvaro Velho relativamente ao ato de fumar no recinto?",
+        "options": [
+            {"text": "É totalmente proibido fumar em qualquer espaço do recinto, aberto ou fechado", "isCorrect": true, "rationale": "O Artigo 184.º impõe a interdição total do tabaco em todo o perímetro físico sob gestão da escola."},
+            {"text": "Permite-se o consumo de tabaco nos pátios descobertos distantes dos blocos", "isCorrect": false, "rationale": "A lei antitabaco em vigor nas escolas proíbe o ato mesmo ao ar livre."},
+            {"text": "Fumar é livre apenas para o corpo docente e assistentes operacionais", "isCorrect": false, "rationale": "A proibição é universal e abrange funcionários, encarregados de educação e alunos."},
+            {"text": "A interdição limita-se aos cigarros eletrónicos (vapes)", "isCorrect": false, "rationale": "Cigarros convencionais e vaporizadores partilham exatamente a mesma proibição total."}
+        ],
+        "hint": "A regra visa a proteção ambiental de saúde pública absoluta de toda a comunidade."
+    },
+    {
+        "number": 18,
+        "question": "A quem pertencem as competências de aprovação de contas de gerência e orçamento interno?",
+        "options": [
+            {"text": "À Associação de Pais e Encarregados de Educação", "isCorrect": false, "rationale": "A associação tem contabilidade autónoma e não gere verbas do Estado."},
+            {"text": "Ao Conselho Pedagógico alargado", "isCorrect": false, "rationale": "O Conselho Pedagógico avalia currículos e metas, não fluxos monetários."},
+            {"text": "Ao Conselho Administrativo", "isCorrect": true, "rationale": "O Artigo 22.º indica o Conselho Administrativo como o órgão deliberativo financeiro da escola."},
+            {"text": "Ao Inspetor Geral de Finanças do Ministério", "isCorrect": false, "rationale": "A tutela fiscaliza, mas a execução e voto interno competem ao órgão local."}
+        ],
+        "hint": "Trata-se de um órgão colegial restrito focado na gestão financeira interna."
+    },
+    {
+        "number": 19,
+        "question": "Qual é a definição regulamentar das Atividades de Enriquecimento Curricular (AEC)?",
+        "options": [
+            {"text": "Aulas suplementares de avaliação sumativa focadas no 3.º ciclo", "isCorrect": false, "rationale": "As AEC não detêm avaliações sumativas nem operam no ensino secundário ou terceiro ciclo."},
+            {"text": "Treinos competitivos obrigatórios integrados na nota de Educação Física", "isCorrect": false, "rationale": "O desporto escolar cumpre essa função competitiva de forma paralela e voluntária."},
+            {"text": "Atividades de natureza lúdica, formativa e cultural com caráter facultativo para o 1.º ciclo", "isCorrect": true, "rationale": "O Artigo 5.º define as AEC como componentes eminentemente lúdicas destinadas ao ensino primário."},
+            {"text": "Aulas de compensação obrigatórias para alunos com excesso de faltas", "isCorrect": false, "rationale": "Planos de recuperação seguem termos específicos e não se confundem com as AEC."}
+        ],
+        "hint": "Decorrem no final do período da manhã ou tarde no primeiro ciclo escolar."
+    },
+    {
+        "number": 20,
+        "question": "Qual é o grande objetivo pedagógico dos Domínios de Autonomia Curricular (DAC)?",
+        "options": [
+            {"text": "Permitir a dispensa de disciplinas opcionais por decisão do aluno", "isCorrect": false, "rationale": "A matriz curricular obrigatória de disciplinas mantém-se intocada."},
+            {"text": "Articular conteúdos de várias disciplinas através do desenvolvimento de projetos integrados", "isCorrect": true, "rationale": "O regulamento consagra os DAC como ferramentas de interdisciplinaridade e trabalho colaborativo."},
+            {"text": "Aumentar os tempos de recreio e reduzir a carga de exames nacionais", "isCorrect": false, "rationale": "Os DAC constituem tempo de trabalho escolar letivo e oficinal sério."},
+            {"text": "Transferir turmas para atividades fora da escola sem supervisão docente", "isCorrect": false, "rationale": "Toda a atividade DAC obedece a planeamento e vigilância pedagógica rigorosa."}
+        ],
+        "hint": "Baseia-se na fusão e cruzamento prático de matérias e saberes em projetos comuns."
+    },
+    {
+        "number": 21,
+        "question": "Qual é a consequência direta do cometimento de uma infração considerada Muito Grave?",
+        "options": [
+            {"text": "Instauração de procedimento disciplinar que pode levar a medidas sancionatórias de suspensão", "isCorrect": true, "rationale": "O Artigo 116.º determina a abertura de processo com potencial aplicação de sanções graves como suspensões temporárias."},
+            {"text": "Apenas um reparo verbal informal registado pelo professor na aula", "isCorrect": false, "rationale": "O reparo verbal aplica-se a desvios de ordem estritamente ligeiros."},
+            {"text": "Atribuição automática de nota negativa a todas as disciplinas do período", "isCorrect": false, "rationale": "Sanções disciplinares não anulam classificações académicas de forma direta retroativa."},
+            {"text": "Obrigação de transferência imediata de residência civil da família", "isCorrect": false, "rationale": "As penalizações limitam-se ao âmbito estrito da matrícula e frequência escolar."}
+        ],
+        "hint": "Estas infrações incluem violência física, bullying grave ou danos intencionais no edificado."
+    },
+    {
+        "number": 22,
+        "question": "Quem detém por inerência de funções a presidência das reuniões do Conselho Pedagógico?",
+        "options": [
+            {"text": "O Coordenador Intermédio eleito pelos Diretores de Turma", "isCorrect": false, "rationale": "Este elemento integra a mesa de debate, mas não chefia o órgão."},
+            {"text": "O Presidente eleito do Conselho Geral", "isCorrect": false, "rationale": "O Conselho Geral fiscaliza e define estratégias, operando de forma autónoma."},
+            {"text": "O Diretor do Agrupamento", "isCorrect": true, "rationale": "O Artigo 19.º confia a liderança e condução dos trabalhos pedagógicos centrais ao Diretor."},
+            {"text": "O representante nomeado pela Direção-Geral da Administração Escolar", "isCorrect": false, "rationale": "O órgão é de gestão estritamente interna e liderado pela autoridade escolar residente."}
+        ],
+        "hint": "É a mesma figura que responde pela gestão executiva corrente de todo o agrupamento."
+    },
+    {
+        "number": 23,
+        "question": "O que prevê o regulamento sobre o aluno retido por faltas que ainda se encontre abrangido pela escolaridade obrigatória?",
+        "options": [
+            {"text": "Fica obrigado a frequentar o ano letivo em moldes especiais até perfazer os 18 anos de idade", "isCorrect": true, "rationale": "O Artigo 115.º vincula o aluno em idade de escolaridade obrigatória a cumprir assiduidade e planos integrados."},
+            {"text": "Pode cessar de imediato a frequência escolar e requerer dispensa civil", "isCorrect": false, "rationale": "A lei portuguesa veda o abandono escolar precoce antes da maioridade ou conclusão do ciclo."},
+            {"text": "Fica impedido de entrar no recinto da escola até ao ano seguinte", "isCorrect": false, "rationale": "A escola tem o dever de acolher e integrar o aluno através de estratégias corretivas."},
+            {"text": "É transferido compulsoriamente para o ensino noturno de adultos", "isCorrect": false, "rationale": "O regime noturno obedece a criteria etários legais não aplicáveis ao ensino básico geral."}
+        ],
+        "hint": "O teto cronológico da escolaridade obrigatória dita a retenção no sistema até à maioridade."
+    },
+    {
+        "number": 24,
+        "question": "A partir de que ano de escolaridade os alunos elegem um Delegado de Turma?",
+        "options": [
+            {"text": "7.º ano do 3.º Ciclo", "isCorrect": false, "rationale": "A atividade de representação democrática começa mais cedo na estrutura do agrupamento."},
+            {"text": "4.º ano do 1.º Ciclo", "isCorrect": true, "rationale": "O Artigo 101.º dita que a eleição do delegado arranca no último ano do ensino primário."},
+            {"text": "1.º ano do 1.º Ciclo", "isCorrect": false, "rationale": "Crianças em fase inicial de alfabetização não reúnem os requisitos formais de representação."},
+            {"text": "Apenas no Ensino Secundário", "isCorrect": false, "rationale": "O Álvaro Velho leciona até ao 9.º ano e incentiva a cidadania activa na sua matriz básica."}
+        ],
+        "hint": "Trata-se do ano terminal do primeiro ciclo (antiga quarta classe)."
+    },
+    {
+        "number": 25,
+        "question": "Que gabinete ou serviço escolar trata de candidaturas a auxílios económicos e seguro escolar?",
+        "options": [
+            {"text": "Serviços de Ação Social Escolar (ASE)", "isCorrect": true, "rationale": "O regulamento confia toda a instrução de processos socioeconómicos, passes e seguros à ASE."},
+            {"text": "Gabinete de Atendimento da Portaria Principal", "isCorrect": false, "rationale": "A portaria faz triagem de segurança e correspondência operacional ligeira."},
+            {"text": "Secretaria de Direção Executiva", "isCorrect": false, "rationale": "A secretaria do Diretor trata de despachos institucionais e atas, não de subsídios individuais."},
+            {"text": "Sede da Associação de Estudantes", "isCorrect": false, "rationale": "A associação apoia projetos lúdicos, carecendo de poderes de gestão pública de fundos."}
+        ],
+        "hint": "Usa a sigla associada aos apoios económicos diretos geridos pela administração escolar."
+    },
+    {
+        "number": 26,
+        "question": "Como funciona o aluguer e a responsabilidade de utilização dos cacifos no Agrupamento?",
+        "options": [
+            {"text": "O aluguer faz-se na secretaria sob caução, a cópia da chave fica na escola e a gestão não responde por furtos", "isCorrect": true, "rationale": "Conforme o Artigo 186.º (n.º 9), os cacifos exigem caução anual e o Órgão de Gestão exime-se de responsabilidade por desaparecimento de valores."},
+            {"text": "A Associação de Estudantes gere o aluguer gratuitamente e garante seguro total dos bens", "isCorrect": false, "rationale": "O processo é tramitado exclusivamente pelos Serviços Administrativos oficiais da escola com taxas fixas."},
+            {"text": "O aluno pode trazer o seu próprio cadeado sem avisar ninguém e escolher qualquer cacifo livre", "isCorrect": false, "rationale": "A distribuição é regulada, havendo necessidade de registo técnico e de entrega de cópia de segurança na secretaria."},
+            {"text": "Apenas os alunos com subsídio da Ação Social Escolar têm direito ao uso de cacifos", "isCorrect": false, "rationale": "O serviço está aberto a qualquer estudante matriculado, dependendo apenas do stock de cacifos disponível."}
+        ],
+        "hint": "O regulamento protege a escola guardando uma cópia da chave e isentando-a de reembolsar perdas materiais."
+    },
+    {
+        "number": 27,
+        "question": "Se o Cartão de Estudante for perdido ou danificado por negligência do aluno, qual é a penalização financeira?",
+        "options": [
+            {"text": "O aluno é obrigado a pagar o custo real de produção acrescido de uma taxa de 1,50 €", "isCorrect": true, "rationale": "O Artigo 187.º estipula esta penalização monetária específica como forma de responsabilização pela conservação do suporte magnético."},
+            {"text": "O aluno fica suspenso das aulas até que compre um cartão novo", "isCorrect": false, "rationale": "A perda de um cartão gera apenas custos de secretaria, nunca sanções penais ou pedagógicas de afastamento letivo."},
+            {"text": "A escola emite cartões de substituição vitalícios sem qualquer tipo de custo para a família", "isCorrect": false, "rationale": "A gratuicidade só se aplica ao primeiro cartão entregue no início do ciclo escolar, sendo as segundas vias faturadas."},
+            {"text": "É cobrada uma coima fixa de 20 € diretamente no quiosque digital", "isCorrect": false, "rationale": "O valor de 20 € é, na verdade, o limite máximo de saldo que o cartão pode armazenar para despesas na papelaria."}
+        ],
+        "hint": "É cobrado o preço base do cartão com um agravamento administrativo inferior a dois euros."
+    },
+    {
+        "number": 28,
+        "question": "O que dita o Regulamento Interno sobre o regime de assiduidade de um aluno proposto para a Sala de Estudo?",
+        "options": [
+            {"text": "A frequência passa a ser obrigatória e a acumulação de 3 faltas injustificadas pode ditar a exclusão do apoio", "isCorrect": true, "rationale": "Conforme o Artigo 75.º (n.º 3), após a autorização do encarregado de educação, as faltas contam e o limite de exclusão é de três registos injustificados."},
+            {"text": "A presença é puramente facultativa e o aluno só comparece se não tiver trabalhos de casa para fazer", "isCorrect": false, "rationale": "Uma vez inscrito, o aluno fica formalmente vinculado ao horário aprovado, sob controlo de presenças informatizado."},
+            {"text": "As faltas dadas na Sala de Estudo não necessitam de ser justificadas junto do Diretor de Turma", "isCorrect": false, "rationale": "Todas as estruturas do agrupamento partilham o mesmo dever legal de justificação de ausências no prazo legal."},
+            {"text": "O aluno é obrigado a ir mas pode acumular faltas ilimitadas sem qualquer consequência", "isCorrect": false, "rationale": "Para evitar o desperdício de recursos pedagógicos, a reincidência de faltas corta o direito ao espaço de estudo."}
+        ],
+        "hint": "Este limite de 3 faltas injustificadas para perda de apoios repete-se noutros artigos do normativo."
+    },
+    {
+        "number": 29,
+        "question": "Ao nível da organização da sala de aula, qual das seguintes atitudes reflete um dever regulamentar do estudante?",
+        "options": [
+            {"text": "Afixar trabalhos apenas nos painéis próprios e mexer em janelas ou cortinas só com autorização do professor", "isCorrect": true, "rationale": "O Artigo 224.º regula minuciosamente a preservação ambiental do espaço físico de aprendizagem para evitar a degradação das salas."},
+            {"text": "Entrar na sala de aula mal chegue à escola, mesmo que o professor e os funcionários não estejam presentes", "isCorrect": false, "rationale": "A entrada dos alunos exige sempre a supervisão direta ou a indicação clara do docente ou do assistente operacional."},
+            {"text": "Mudar a disposição das mesas e cadeiras a meio da lição sem consultar o orientador do espaço", "isCorrect": false, "rationale": "A estrutura de mobiliário deve manter-se estável para garantir a circulação e segurança de todos os utentes."},
+            {"text": "Escrever nas tampas das mesas desde que utilize uma caneta com tinta lavável ou giz", "isCorrect": false, "rationale": "Qualquer ato de escrita ou dano em mobiliário escolar é considerado infração patrimonial e passível de sanção."}
+        ],
+        "hint": "Foca-te na regra que proíbe colar cartazes diretamente nas paredes pintadas e que exige autorização para abrir janelas."
+    },
+    {
+        "number": 30,
+        "question": "Em que condições específicas é que o Seguro Escolar do Agrupamento cobre o trajeto de ida e volta do aluno?",
+        "options": [
+            {"text": "Cobre o percurso habitual entre a residência e a escola, desde que este trajeto seja efetuado a pé pelo aluno", "isCorrect": true, "rationale": "O Artigo 99.º determina regras muito específicas sobre a proteção nas vias públicas, limitando a cobertura pedestre nos termos legais."},
+            {"text": "Cobre qualquer trajeto de transporte, mesmo que o aluno decida ir para outra cidade após as aulas", "isCorrect": false, "rationale": "O desvio de rota para atividades puramente privadas anula de imediato a responsabilidade do seguro da instituição."},
+            {"text": "O seguro só funciona dentro do perímetro dos blocos de aulas, nunca cobrindo a rua ou transportes", "isCorrect": false, "rationale": "Existe proteção de trajeto (itinerário casa-escola-casa), mas a legislação impõe critérios estritos de validação."},
+            {"text": "Cobre apenas os trajetos efetuados em automóvel particular conduzido pelo próprio Delegado de Turma", "isCorrect": false, "rationale": "Esta afirmação é incorreta e infundada face ao perfil etário e legal dos discentes do ensino básico."}
+        ],
+        "hint": "A proteção de percurso foca-se na deslocação direta e pedestre feita de e para o estabelecimento escolar."
+    }
+]
